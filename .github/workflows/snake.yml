@@ -1,4 +1,7 @@
-name: Generate GitHub contribution snake
+name: Generate profile README graphics
+
+# The snake and the activity graph are published together because
+# ghaction-github-pages replaces the whole output branch on every run.
 
 on:
   # run automatically every 24 hours
@@ -16,6 +19,9 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -24,11 +30,16 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Publish snake SVGs to output branch
+      - name: Generate activity graph SVGs
+        run: python3 scripts/activity_graph.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+
+      - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-

@@ -48,7 +48,11 @@ I'm doing my MS in Artificial Intelligence at Northeastern University, and most 
 
 ## 📈 Contribution Graph
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vashhdev&theme=github-compact)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vashhdev/vashhdev/output/activity-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vashhdev/vashhdev/output/activity-graph.svg" />
+  <img alt="GitHub contributions over the last 31 days" src="https://raw.githubusercontent.com/vashhdev/vashhdev/output/activity-graph.svg" />
+</picture>
 
 ## 🐍 Contribution Snake
 
