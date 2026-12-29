@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="42" viewBox="0 0 128 42" role="img" aria-labelledby="a">
+<title id="a">Instagram</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.h{fill:#3a2212;font-weight:600}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<g transform="rotate(1.5 64 21)"><path d="M7 7h102l12 14l-12 14h-102z" fill="#c99561" stroke="#5b3a21" stroke-width="2" stroke-linejoin="round"/><path d="M14 14h30M62 29h36" stroke="#b27f4c" stroke-width="1.5"/><circle cx="14" cy="21" r="2" fill="#5b3a21"/>
+<text x="63" y="26" class="h" font-size="14" text-anchor="middle">Instagram</text></g>
+</svg>

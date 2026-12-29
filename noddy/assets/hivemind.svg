@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="98" viewBox="0 0 412 98" role="img" aria-labelledby="a">
+<title id="a">HIVEMIND. 24 drones share one brain and learn to fly right in front of you, from zero.</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.h{fill:#1f2328;font-weight:600}.t{fill:#59636e}@keyframes bob{to{transform:translateY(-4px)}}.bob{animation:bob 1.1s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x=".5" y=".5" width="411" height="97" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="12" y="12" width="74" height="74" rx="6" fill="#eff2f5"/><g class="bob" style="animation-delay:-0s"><g transform="translate(20 24) scale(2.6)" shape-rendering="crispEdges"><path fill="#c9d1d9" d="M0 0h3v1h-3zM8 0h3v1h-3z"/><path fill="#8b949e" d="M1 1h1v1h-1zM9 1h1v1h-1zM1 2h1v1h-1zM9 2h1v1h-1z"/><path fill="#2ea043" d="M2 2h7v1h-7zM2 3h2v1h-2zM7 3h2v1h-2zM3 4h5v1h-5z"/><path fill="#f8a334" d="M4 3h3v1h-3z"/></g></g><g class="bob" style="animation-delay:-0.5s"><g transform="translate(48 40) scale(2.6)" shape-rendering="crispEdges"><path fill="#c9d1d9" d="M0 0h3v1h-3zM8 0h3v1h-3z"/><path fill="#8b949e" d="M1 1h1v1h-1zM9 1h1v1h-1zM1 2h1v1h-1zM9 2h1v1h-1z"/><path fill="#2ea043" d="M2 2h7v1h-7zM2 3h2v1h-2zM7 3h2v1h-2zM3 4h5v1h-5z"/><path fill="#f8a334" d="M4 3h3v1h-3z"/></g></g><g class="bob" style="animation-delay:-0.9s"><g transform="translate(22 60) scale(2.6)" shape-rendering="crispEdges"><path fill="#c9d1d9" d="M0 0h3v1h-3zM8 0h3v1h-3z"/><path fill="#8b949e" d="M1 1h1v1h-1zM9 1h1v1h-1zM1 2h1v1h-1zM9 2h1v1h-1z"/><path fill="#2ea043" d="M2 2h7v1h-7zM2 3h2v1h-2zM7 3h2v1h-2zM3 4h5v1h-5z"/><path fill="#f8a334" d="M4 3h3v1h-3z"/></g></g>
+<text x="102" y="35" class="h" font-size="15">HIVEMIND</text>
+<text x="102" y="57" class="t" font-size="12.5">24 drones share one brain and learn to fly</text><text x="102" y="75" class="t" font-size="12.5">right in front of you, from zero.</text>
+<path d="M390 45l5 5l-5 5" fill="none" stroke="#b8602a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
